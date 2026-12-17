@@ -443,6 +443,7 @@ De maneira geral, espera-se que os profissionais de cybersecurity realizem uma s
 
 - [Dehashed](https://www.dehashed.com/) - Veja as credenciais vazadas.
 - [SecurityTrails](https://securitytrails.com/) - Extensos dados de DNS.
+- [NetAPI](https://netapi.com/lookup-domain/) - Consulta de domínios e IP reverso, com [listas diárias](https://netapi.com/lists-all-domains/) de domínios recém-registrados e excluídos de 1.584 TLDs.
 - [DorkSearch](https://dorksearch.com/) - Google dorking muito rápido.
 - [ExploitDB](https://www.exploit-db.com/) - Arquivo de vários exploits.
 - [ZoomEye](https://www.zoomeye.org/) - Reúna informações sobre alvos.
@@ -455,9 +456,9 @@ De maneira geral, espera-se que os profissionais de cybersecurity realizem uma s
 - [FullHunt](https://fullhunt.io/) - Superfícies de ataque de pesquisa e descoberta.
 - [AlienVault](https://otx.alienvault.com/) - Pesquise e descubra sobre ataques de surfaces.
 - [ONYPHE](https://www.onyphe.io/) - Amplo feed de inteligência de ameaças.
-- [Grep App](https://grep.app/) - Coleta dados de inteligência de ameaças cibernéticas.
-- [URL Scan](https://urlscan.io/) - Pesquise em meio milhão de repositórios git.
-- [Vulners](https://vulners.com/) - Serviço gratuito para digitalizar e analisar sites.
+- [Grep App](https://grep.app/) - Pesquise em meio milhão de repositórios git.
+- [URL Scan](https://urlscan.io/) - Serviço gratuito para digitalizar e analisar sites.
+- [Vulners](https://vulners.com/) - Procure vulnerabilidades em um grande banco de dados.
 - [WayBackMachine](https://archive.org/web/) - Visualize o conteúdo de sites excluídos.
 - [Shodan](https://www.shodan.io/) - Procure dispositivos conectados à internet.
 - [Netlas](https://netlas.io/) - Pesquise e monitore ativos conectados à Internet.
