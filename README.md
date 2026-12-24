@@ -437,6 +437,7 @@ De maneira geral, espera-se que os profissionais de cybersecurity realizem uma s
 - [LiveOverflow](https://www.youtube.com/c/LiveOverflow) - Envolve hacking, vídeos de gravação e capture the flags.
 - [The PC Security Channel](https://www.youtube.com/c/thepcsecuritychannel) - Segurança do Windows, notícias sobre malware e tutoriais.
 - [Coach De Osasco](https://www.youtube.com/@coachdeosasco) - Segurança da informação, privacidade digital, tutoriais de ferramentas de proteção e conceitos de redes e hacking.
+- [CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live) - Notícias de cibersegurança ao vivo 24/7 (em inglês): vazamentos de dados, ransomware, quedas de serviços, novas CVEs e alertas da CISA.
 
 
 ## 🔎 Ferramentas de busca
